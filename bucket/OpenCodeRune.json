@@ -9,10 +9,10 @@
             "hash": "d9b86a3cee1620c8ce122d1bbeee1510668278b20da4ae2904f05366168f74d3"
         }
     },
-    "bin": "OpenCode-Rune.exe",
+    "bin": "opencode-desktop.exe",
     "shortcuts": [
         [
-            "opencode-desktop.exe",
+            "OpenCode-Rune.exe",
             "OpenCode Rune"
         ]
     ],
