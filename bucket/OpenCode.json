@@ -1,0 +1,31 @@
+{
+    "version": "0.0.0",
+    "description": "OpenCode Rune desktop application",
+    "homepage": "https://github.com/anomalyco/opencode-rune",
+    "license": "MIT",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/anomalyco/opencode-rune/releases/download/v0.0.0-dev-506/OpenCode-Rune-0.0.0-dev-506-windows-x64.zip",
+            "hash": "d9b86a3cee1620c8ce122d1bbeee1510668278b20da4ae2904f05366168f74d3"
+        }
+    },
+    "bin": "OpenCode-Rune.exe",
+    "shortcuts": [
+        [
+            "OpenCode-Rune.exe",
+            "OpenCode Rune"
+        ]
+    ],
+    "checkver": {
+        "url": "https://api.github.com/repos/anomalyco/opencode-rune/releases/latest",
+        "jsonpath": "$.tag_name",
+        "regex": "v(.+)"
+    },
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/anomalyco/opencode-rune/releases/download/v$version/OpenCode-Rune-$version-windows-x64.zip"
+            }
+        }
+    }
+}
