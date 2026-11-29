@@ -12,7 +12,7 @@
     "bin": "OpenCode-Rune.exe",
     "shortcuts": [
         [
-            "OpenCode-Rune.exe",
+            "opencode-desktop.exe",
             "OpenCode Rune"
         ]
     ],
