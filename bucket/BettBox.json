@@ -6,7 +6,7 @@
   "architecture": {
     "64bit": {
       "url": "https://github.com/appshubcc/Bettbox/releases/download/v1.20.4/Bettbox-1.20.4-windows-amd64-portable.zip",
-      "hash": "<sha256>"
+      "hash": "20c607390ac201669ee11bebaeb904d3939fa3fe0719f6949b284b93652faf91"
     }
   },
   "bin": "Bettbox.exe",
